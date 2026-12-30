@@ -1,0 +1,36 @@
+name: taja_shakbhaji_wala
+description: "તાજા શાકભાજીવાળા - હેન્ડ્સ-ફ્રી ગુજરાતી વૉઇસ એપ"
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_tts: ^4.0.2
+  speech_to_text: ^7.0.0
+  shared_preferences: ^2.3.2
+  wakelock_plus: ^1.2.8
+  flutter_local_notifications: ^17.2.2
+  timezone: ^0.9.4
+  url_launcher: ^6.3.0
+  share_plus: ^10.0.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+  flutter_launcher_icons: ^0.14.1
+
+flutter:
+  uses-material-design: true
+
+# Launcher icon generated from assets/icon.png during the CI build
+flutter_launcher_icons:
+  android: true
+  ios: false
+  image_path: "assets/icon.png"
+  adaptive_icon_background: "#FFFFFF"
+  adaptive_icon_foreground: "assets/icon.png"
